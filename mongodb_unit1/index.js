@@ -29,7 +29,7 @@ app.use('/api/videos', videoRouter)
 app.use("/api/channel", channelRouter)
 
 app.listen(4000, () => {
-    console.log("server is running on port " + 4000)
+    console.log("server is running on port: " + 4000)
 })
 
 //.  http://localhost:4000/api/create-user

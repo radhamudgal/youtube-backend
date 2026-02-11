@@ -16,10 +16,10 @@ const app = express();
 
 app.use(express.json())
 
-mongoose.connect(process.env.MONGO_URI)
+/*mongoose.connect(process.env.MONGO_URI)
 .then(() => {
   console.log("DB is connected")
-}).catch((err) => console.log("err", err.message))
+}).catch((err) => console.log("err", err.message)) */
 
 // endpoints
 
@@ -28,8 +28,8 @@ app.use('/api/videos', videoRouter)
 
 app.use("/api/channel", channelRouter)
 
-app.listen(port, () => {
-    console.log("server is running on port " + port)
+app.listen(4000, () => {
+    console.log("server is running on port " + 4000)
 })
 
 //.  http://localhost:4000/api/create-user
